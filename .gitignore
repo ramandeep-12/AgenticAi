@@ -8,6 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+venv/
+env/
 
 # Secrets / API keys
 .env
@@ -21,7 +23,20 @@ credentials.json
 # Jupyter
 .ipynb_checkpoints/
 
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Logs / local data (vector stores, sqlite checkpointers)
+*.log
+chroma_db/
+*.sqlite
+*.db
+
 # OS / editor
 .DS_Store
+Thumbs.db
 .vscode/
 .idea/
